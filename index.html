@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Job & Internship Portal</title>
+    <meta
+      name="description"
+      content="A modern student job and internship portal with job search, applications, and admin tools."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script src="assets/js/script.js" defer></script>
+  </head>
+  <body data-page="home">
+    <header class="topbar">
+      <a class="brand" href="index.html">Portal</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="jobs.html">Internships</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="admin.html">Admin</a>
+        <button class="ghost-btn" data-open-auth id="authButton">Login / Register</button>
+        <button class="icon-btn" data-theme-toggle aria-label="Toggle color theme">☀️</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Student Opportunities • Career Growth</p>
+          <h1>Find Your Dream Internship &amp; Job</h1>
+          <p class="hero-text">
+            Discover curated internships and entry-level jobs designed for ambitious students and graduates.
+          </p>
+          <form class="search-card" id="homeSearchForm">
+            <input type="text" name="role" placeholder="Search role" />
+            <input type="text" name="location" placeholder="Location" />
+            <input type="text" name="skills" placeholder="Skills" />
+            <button type="submit">Search</button>
+          </form>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="jobs.html">Explore Opportunities</a>
+            <a class="btn btn-secondary" href="admin.html">Admin Panel</a>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="panel-card">
+            <h3>Featured this week</h3>
+            <ul>
+              <li>Remote Product Design Internships</li>
+              <li>Software Engineering Internships</li>
+              <li>Marketing Analyst Roles</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <h2>Popular Opportunities</h2>
+          <a href="jobs.html">View all</a>
+        </div>
+        <div class="cards-grid" id="featuredJobs"></div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-heading">
+          <h2>Why students love this portal</h2>
+        </div>
+        <div class="info-grid">
+          <article class="info-card">
+            <h3>Curated Roles</h3>
+            <p>Fresh opportunities from startups, MNCs, and local companies.</p>
+          </article>
+          <article class="info-card">
+            <h3>Easy Applications</h3>
+            <p>Apply in a few clicks and track your progress from one dashboard.</p>
+          </article>
+          <article class="info-card">
+            <h3>Built for Mobility</h3>
+            <p>Clean design and responsive layout for phones, tablets, and desktops.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="section-heading">
+          <h2>Contact Us</h2>
+        </div>
+        <form class="contact-form">
+          <input type="text" placeholder="Your name" />
+          <input type="email" placeholder="Your email" />
+          <textarea rows="4" placeholder="How can we help?"></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <div class="modal-overlay" id="authModal" aria-hidden="true">
+      <div class="modal-card">
+        <button class="close-btn" data-close-auth aria-label="Close auth modal">×</button>
+        <div class="tab-switcher">
+          <button class="tab active" data-tab="login">Login</button>
+          <button class="tab" data-tab="register">Register</button>
+        </div>
+        <div class="auth-message" id="authMessage"></div>
+        <form id="loginForm" class="auth-form active-form">
+          <input type="email" name="email" placeholder="Email" required />
+          <input type="password" name="password" placeholder="Password" required />
+          <button type="submit" class="btn btn-primary">Login</button>
+        </form>
+        <form id="registerForm" class="auth-form">
+          <input type="text" name="name" placeholder="Full name" required />
+          <input type="email" name="email" placeholder="Email" required />
+          <input type="password" name="password" placeholder="Password" required />
+          <button type="submit" class="btn btn-primary">Create Account</button>
+        </form>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>© 2026 Student Job & Internship Portal</p>
+    </footer>
+  </body>
+</html>

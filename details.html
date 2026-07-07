@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Details</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script src="assets/js/script.js" defer></script>
+  </head>
+  <body data-page="details">
+    <header class="topbar">
+      <a class="brand" href="index.html">Portal</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="jobs.html">Internships</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="admin.html">Admin</a>
+        <button class="ghost-btn" data-open-auth id="authButton">Login / Register</button>
+        <button class="icon-btn" data-theme-toggle aria-label="Toggle color theme">☀️</button>
+      </nav>
+    </header>
+
+    <main class="page-shell detail-layout">
+      <section class="detail-card" id="jobDetails"></section>
+      <aside class="apply-card">
+        <h3>Apply Now</h3>
+        <form id="applyForm" class="stack-form">
+          <input type="text" name="name" placeholder="Your name" required />
+          <input type="email" name="email" placeholder="Your email" required />
+          <input type="tel" name="phone" placeholder="Phone number" required />
+          <input type="file" name="resume" accept=".pdf,.doc,.docx" />
+          <textarea name="message" rows="4" placeholder="Tell us why you are a fit"></textarea>
+          <button type="submit" class="btn btn-primary">Submit Application</button>
+        </form>
+      </aside>
+    </main>
+
+    <div class="modal-overlay" id="authModal" aria-hidden="true">
+      <div class="modal-card">
+        <button class="close-btn" data-close-auth aria-label="Close auth modal">×</button>
+        <div class="tab-switcher">
+          <button class="tab active" data-tab="login">Login</button>
+          <button class="tab" data-tab="register">Register</button>
+        </div>
+        <div class="auth-message" id="authMessage"></div>
+        <form id="loginForm" class="auth-form active-form">
+          <input type="email" name="email" placeholder="Email" required />
+          <input type="password" name="password" placeholder="Password" required />
+          <button type="submit" class="btn btn-primary">Login</button>
+        </form>
+        <form id="registerForm" class="auth-form">
+          <input type="text" name="name" placeholder="Full name" required />
+          <input type="email" name="email" placeholder="Email" required />
+          <input type="password" name="password" placeholder="Password" required />
+          <button type="submit" class="btn btn-primary">Create Account</button>
+        </form>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>© 2026 Student Job & Internship Portal</p>
+    </footer>
+  </body>
+</html>
